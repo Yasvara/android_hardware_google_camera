@@ -43,7 +43,7 @@ cc_defaults {
         "profiler.cc",
     ],
 
-    include_dirs: ["."],
+    local_include_dirs: ["."],
 
     cflags: [
         "-Werror",
